@@ -1,0 +1,90 @@
+/**
+ * 老傅陪读助手 - 全局样式
+ * 品牌色: 科技蓝 + 深灰 + 明黄
+ */
+
+// 品牌色变量
+$primary-color: #1890FF;    // 科技蓝
+$secondary-color: #2F3542;  // 深灰
+$accent-color: #FFD43B;     // 明黄（启发/开窍的瞬间）
+$success-color: #52C41A;    // 掌握
+$warning-color: #FAAD14;    // 模糊
+$error-color: #FF4D4F;      // 薄弱
+
+// 文字色
+$text-primary: #2F3542;
+$text-secondary: #666666;
+$text-light: #999999;
+
+// 背景色
+$bg-primary: #F5F7FA;
+$bg-card: #FFFFFF;
+
+// 全局样式
+page {
+  background-color: $bg-primary;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  color: $text-primary;
+  font-size: 28rpx;
+  line-height: 1.6;
+}
+
+// 安全区域
+.safe-area-bottom {
+  padding-bottom: constant(safe-area-inset-bottom);
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+// 卡片样式
+.card {
+  background: $bg-card;
+  border-radius: 16rpx;
+  padding: 32rpx;
+  margin: 24rpx;
+  box-shadow: 0 4rpx 12rpx rgba(0, 0, 0, 0.05);
+}
+
+// 按钮样式
+.btn-primary {
+  background: linear-gradient(135deg, $primary-color 0%, #40a9ff 100%);
+  color: #FFFFFF;
+  border: none;
+  border-radius: 48rpx;
+  padding: 24rpx 48rpx;
+  font-size: 32rpx;
+  font-weight: 500;
+  
+  &:active {
+    opacity: 0.9;
+  }
+}
+
+.btn-secondary {
+  background: $bg-primary;
+  color: $text-primary;
+  border: 2rpx solid #E8E8E8;
+  border-radius: 48rpx;
+  padding: 24rpx 48rpx;
+  font-size: 32rpx;
+}
+
+// 标题样式
+.section-title {
+  font-size: 36rpx;
+  font-weight: 600;
+  color: $text-primary;
+  margin-bottom: 24rpx;
+}
+
+// 知识点掌握度颜色
+.mastery-high {
+  color: $success-color;
+}
+
+.mastery-medium {
+  color: $warning-color;
+}
+
+.mastery-low {
+  color: $error-color;
+}
